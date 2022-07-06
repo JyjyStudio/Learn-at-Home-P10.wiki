@@ -61,3 +61,5 @@ Page de chat, permettant de communiquer avec les autres utilisateurs, de consult
 **Alors** je suis de retour sur la page chat, le contact et la conversation disparaissent
 
 ## Diagramme cas d'usage
+
+<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/a7a6a8718ff5d83c20476be57b91f1f5dc4fa587/Diagramme%20cas%20usage%20page%20chat.drawio.svg" alt="diagramme page chat"/>
