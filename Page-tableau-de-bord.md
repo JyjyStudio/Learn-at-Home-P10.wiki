@@ -27,7 +27,7 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 
 **Alors** les prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
-##En tant qu'enseignant, je veux voir toutes les tâches que j'ai assignées :
+### En tant qu'enseignant, je veux voir toutes les tâches que j'ai assignées :
 **Etant** sur la page tableau de bord
 
 **Quand** je clique sur le bouton "Tâches" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
