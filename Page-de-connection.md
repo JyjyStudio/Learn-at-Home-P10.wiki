@@ -4,27 +4,29 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Questions au client :**
 
-Inscriptions ouvertes ou fermées (via URL ou code d'invitation ?) ?
-Inscription séparée pour les deux types de profils (apprenants et enseignants) ?
-Connection séparée pour les deux types de profils (apprenants et enseignants) ?
-Quel mode de récupération du mot de passe ? (mail, téléphone, app mobile..)
-Quels informations à demander durant l'inscription ?
-Autres profils ? (parents par exemple)
-Condition générale d'utilisation, législation
-Composants à développer :
+- Inscriptions ouvertes ou fermées (via URL ou code d'invitation ?) ?
+- Inscription séparée pour les deux types de profils (apprenants et enseignants) ?
+- Connection séparée pour les deux types de profils (apprenants et enseignants) ?
+- Quel mode de récupération du mot de passe ? (mail, téléphone, app mobile..)
+- Quels informations à demander durant l'inscription ?
+- Autres profils ? (parents par exemple)
+- Condition générale d'utilisation, législation
 
-Eléments de formulaire (input, radio, bouton)
-Captcha (intégrer celui de Google par exemple)
-Modale formulaire
-User stories
-En tant qu'utilisateur, je veux accéder au formulaire d'inscription :
-Etant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
+**Composants à développer :**
 
-Quand je clique sur le bouton "S'inscrire".
+- Eléments de formulaire (input, checkbox, bouton)
+- Modale formulaire
 
-Alors j'arrive sur un second formulaire avec plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU..).
+## User stories
 
-En tant que apprenant, je veux m'inscrire pour accéder au site :
+**En tant qu'utilisateur, je veux accéder au formulaire d'inscription :**
+**Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
+
+**Quand** je clique sur le bouton "S'inscrire".
+
+**Alors** j'arrive sur un second formulaire avec plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU..).
+
+**En tant que apprenant, je veux m'inscrire pour accéder au site :**
 Etant donné que je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU..).
 
 Quand je remplis correctement ces champs puis que j'appuie sur le bouton de confirmation.
