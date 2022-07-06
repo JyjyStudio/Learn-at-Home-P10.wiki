@@ -40,7 +40,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Alors** je vois sur mon écrans que ma demande d'inscription a bien été prise en compte, et je recevrais un mail me confirmant mon inscription sur le service dès qu'un administrateur l'aura validé.
 
-#### En tant que qu'utilisateur, je veux me connecter pour accéder au site :
+### En tant que qu'utilisateur, je veux me connecter pour accéder au site :
 **Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 **Quand** je remplis correctement les deux champs du formulaire ("identifiant" et "mot de passe")
