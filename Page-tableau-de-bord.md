@@ -10,12 +10,12 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 - Sidebar
 
 ## User stories
-###En tant qu'apprenant, je veux lire mes prochaines tâches à réaliser : 
+### En tant qu'apprenant, je veux lire mes prochaines tâches à réaliser : 
 **Etant** sur la page tableau de bord
 
 **Alors** mes prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
-###En tant qu'apprenant, je veux voir toutes mes tâches à réaliser : 
+### En tant qu'apprenant, je veux voir toutes mes tâches à réaliser : 
 
 **Etant** sur la page tableau de bord
 
