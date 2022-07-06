@@ -69,4 +69,4 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 **Alors** je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
 
 ## Diagramme cas d'usage
-**comming soon**
+<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/e12778a37332e24ce58283408d5072d827960676/Diagramme%20cas%20usage%20page%20connexion.drawio.svg" alt="diagramme de cas d'usage de la page de connexion"/>
