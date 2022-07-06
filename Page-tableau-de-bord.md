@@ -10,11 +10,11 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 - Sidebar (globale)
 
 ## User stories
-**En tant qu'**apprenant, je veux lire mes prochaines tâches à réaliser :
+**En tant qu**'apprenant, je veux lire mes prochaines tâches à réaliser : 
 **Etant** sur la page tableau de bord
 **Alors** mes prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
-**En tant qu'**apprenant, je veux voir toutes mes tâches à réaliser :
+**En tant qu**'apprenant, je veux voir toutes mes tâches à réaliser : 
 **Etant** sur la page tableau de bord
 **Quand** je clique sur le bouton "Tâches" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
 **Alors** j'arrive sur la page "Mes tâches" avec toutes mes tâches à réaliser
@@ -30,7 +30,7 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 
 **En tant qu'**utilisateur, je veux lire mes prochains événements :
 **Etant** sur la page tableau de bord
-**Alors** les prochaines événements apparaissent au centre à droite de l'écran dans la section "Mes évenements"
+**Alors** les prochaines événements apparaissent au centre à droite de l'écran dans la section "Mes évènements"
 
 **En tant qu'**utilisateur, je veux voir tous mes prochains événements :
 **Etant** sur la page tableau de bord
