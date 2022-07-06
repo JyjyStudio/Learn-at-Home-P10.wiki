@@ -1,8 +1,8 @@
-Objectif :
+**Objectif :**
 
 Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se connecter, de récupérer un mot de passe perdu..
 
-Questions au client :
+**Questions au client :**
 
 Inscriptions ouvertes ou fermées (via URL ou code d'invitation ?) ?
 Inscription séparée pour les deux types de profils (apprenants et enseignants) ?
