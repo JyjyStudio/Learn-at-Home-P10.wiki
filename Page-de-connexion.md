@@ -68,5 +68,5 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Alors** je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
 
-### Diagramme cas d'usage
+## Diagramme cas d'usage
 **comming soon**
