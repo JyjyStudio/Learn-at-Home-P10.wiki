@@ -56,3 +56,5 @@ Page de calendrier, sur laquelle s’affichent les différents événements, ren
 **Alors** je suis de retour sur le calendrier, et l'événement a disparu
 
 ## Diagramme cas d'usage
+
+<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/01e6f7e51ab01317029cecf567753ace86779b9f/Diagrame%20cas%20usage%20page%20calendrier.drawio.svg" alt="diagramme page calendrier"/>
