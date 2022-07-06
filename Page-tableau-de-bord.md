@@ -11,21 +11,31 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 
 ## User stories
 **En tant qu**'apprenant, je veux lire mes prochaines tâches à réaliser : 
+
 **Etant** sur la page tableau de bord
+
 **Alors** mes prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
 **En tant qu**'apprenant, je veux voir toutes mes tâches à réaliser : 
+
 **Etant** sur la page tableau de bord
+
 **Quand** je clique sur le bouton "Tâches" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
+
 **Alors** j'arrive sur la page "Mes tâches" avec toutes mes tâches à réaliser
 
-**En tant qu'**enseignant, je veux lire les tâches que j'ai assignées qui terminent prochainement :
+**En tant qu**'enseignant, je veux lire les tâches que j'ai assignées qui terminent prochainement :
+
 **Etant** sur la page tableau de bord
+
 **Alors** les prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
-**En tant qu'**enseignant, je veux voir toutes les tâches que j'ai assignées :
+**En tant qu**'enseignant, je veux voir toutes les tâches que j'ai assignées :
+
 **Etant** sur la page tableau de bord
+
 **Quand** je clique sur le bouton "Tâches" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
+
 **Alors** j'arrive sur la page "Mes tâches" avec toutes mes tâches que j'ai assignées
 
 **En tant qu'**utilisateur, je veux lire mes prochains événements :
