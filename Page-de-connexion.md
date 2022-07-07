@@ -34,7 +34,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 **Alors** je vois sur mon écrans que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription sur le service.
 
 ### En tant qu'enseignant, je veux m'inscrire pour accéder au site :
-**Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU..).
+**Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
 **Quand** je remplis correctement ces champs, que je coche la case "Je suis un enseignant" puis que j'appuie sur le bouton de confirmation.
 
