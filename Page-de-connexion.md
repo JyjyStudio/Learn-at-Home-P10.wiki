@@ -24,7 +24,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Quand** je clique sur le bouton "S'inscrire".
 
-**Alors** j'arrive sur un second formulaire avec plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU..).
+**Alors** j'arrive sur un second formulaire avec plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
 ### En tant que apprenant, je veux m'inscrire pour accéder au site :
 **Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
