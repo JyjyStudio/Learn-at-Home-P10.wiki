@@ -59,3 +59,4 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 **Alors** j'arrive sur la page "Messagerie" avec toutes mes chats
 
 ## Diagramme cas d'usage
+<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/b3f0a4a345692a81b9425c8712a979e538d57478/Diagramme%20cas%20usage%20page%20tableau%20de%20board.drawio.svg" alt="Diagramme tableau de board"/>
