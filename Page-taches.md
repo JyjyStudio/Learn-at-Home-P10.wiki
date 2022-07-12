@@ -16,33 +16,33 @@ Page de tâches, sur laquelle s’affichent les tâches d'un utilisateur et où 
 
 ## User stories
 
-### En tant qu'utilisateur, je veux lire toutes tâches :
+### • En tant qu'utilisateur, je veux voir toutes mes tâches afin de m'organiser:
 **Etant** sur la page tâches
 
 **Alors** toutes mes tâches s'affichent, avec leur description et la deadline
 
-### En tant qu'utilisateur, je veux ouvrir le formulaire de création de tâche :
+### • En tant qu'enseignant, je veux ouvrir le formulaire de création de tâche afin d'en créer une nouvelle:
 **Etant** sur la page tâches
 
 **Quand** je clique sur le bouton "Nouvelle tâche"
 
 **Alors** une modale s'ouvre avec le formulaire de création de tâche
 
-### En tant qu'utilisateur, je veux créer une tâche pour moi :
+### • En tant qu'enseignant, je veux créer une tâche pour moi afin de m'en souvenir:
 **Etant** sur la modale formulaire de création de tâche
 
 **Quand** je remplis le formulaire correctement, puis que je clique sur le bouton de confirmation
 
 **Alors** la modale se ferme, et la nouvelle tâche apparait sur la page tâche
 
-### En tant qu'enseignant, je veux créer une tâche pour des apprenants :
+### • En tant qu'enseignant, je veux créer une tâche pour des apprenants afin qu'ils sachent ce qu'ils ont a faire:
 **Etant** sur la modale formulaire de création de tâche
 
 **Quand** je remplis le formulaire correctement, j'ajoute les adresses mails / identifiants des étudiants à inviter dans le champ "Invitations", et que je clique sur le bouton de confirmation
 
 **Alors** la modale se ferme, et la nouvelle tâche apparait sur la page tâche avec les invités
 
-### En tant qu'utilisateur, je veux supprimer une tâche :
+### • En tant qu'enseignant, je veux supprimer une tâche afin de mettre a jour la liste des taches:
 **Etant** sur la page tâches
 
 **Quand** je clique sur l'icone corbeille d'une tâche et que je confirme
