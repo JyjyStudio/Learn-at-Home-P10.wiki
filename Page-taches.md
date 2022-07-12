@@ -50,4 +50,4 @@ Page de tâches, sur laquelle s’affichent les tâches d'un utilisateur et où 
 **Alors** je suis de retour sur la page de tâches, et la tâche a disparu
 
 ## Diagramme cas d'usage
-<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/03e70b26aecb0488431111f828e4f706863fd1d9/Diagramme%20cas%20usage%20page%20taches.drawio.svg" alt="Diagramme cas d'usage de la page des taches"/>
+<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/7469a8dc59a4448260d02a6b8a043c18e59fd4ea/Diagramme%20cas%20usage%20page%20taches.drawio.svg" alt="Diagramme cas d'usage de la page des taches"/>
