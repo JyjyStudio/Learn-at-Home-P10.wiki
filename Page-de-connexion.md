@@ -31,14 +31,14 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Quand** je remplis correctement ces champs puis que j'appuie sur le bouton de confirmation.
 
-**Alors** je vois sur mon écrans que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription sur le service.
+**Alors** je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription sur le service.
 
 ### En tant qu'enseignant, je veux m'inscrire pour accéder au site :
 **Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
 **Quand** je remplis correctement ces champs, que je coche la case "Je suis un enseignant" puis que j'appuie sur le bouton de confirmation.
 
-**Alors** je vois sur mon écrans que ma demande d'inscription a bien été prise en compte, et je recevrais un mail me confirmant mon inscription sur le service dès qu'un administrateur l'aura validé.
+**Alors** je vois sur mon écran que ma demande d'inscription a bien été prise en compte, et je recevrais un mail me confirmant mon inscription sur le service dès qu'un administrateur l'aura validé.
 
 ### En tant que qu'utilisateur, je veux me connecter pour accéder au site :
 **Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
@@ -59,14 +59,14 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Quand** je remplis correctement le champ email et que je clique sur le bouton de confirmation.
 
-**Alors** je vois sur mon écrans que mon inscription a bien été prise en compte, et je reçois un mail avec un lien pour modifier mon mot de passe.
+**Alors** je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail avec un lien pour modifier mon mot de passe.
 
 ### En tant qu'utilisateur, je clique sur le lien pour modifier mon mot de passe :
 **Etant donné que** j'ai reçu un mail avec un lien pour modifier mon mot de passe, que j'ai cliqué dessus et que je suis maintenant devant un formulaire avec deux champs ("Nouveau mot de passe", "Confirmer le mot de passe") et un bouton.
 
 **Quand** je remplis correctement les champs et que je clique sur le bouton de confirmation.
 
-**Alors** je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
+**Alors** je vois sur mon écran que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
 
 ## Diagramme cas d'usage
-<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/e12778a37332e24ce58283408d5072d827960676/Diagramme%20cas%20usage%20page%20connexion.drawio.svg" alt="diagramme de cas d'usage de la page de connexion"/>
+<img src="https://raw.githubusercontent.com/JyjyStudio/Learn-Home-P10/b3f0a4a345692a81b9425c8712a979e538d57478/Diagramme%20cas%20usage%20page%20connexion.drawio.svg" alt="diagramme de cas d'usage de la page de connexion"/>
