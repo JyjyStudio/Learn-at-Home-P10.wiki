@@ -19,7 +19,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 ## User stories
 
-### -<u>En tant que</u> utilisateur, <u>je veux</u> accéder au formulaire d'inscription <u>afin</u> de m'inscrire:
+### - <u>En tant que</u> utilisateur, <u>je veux</u> accéder au formulaire d'inscription <u>afin</u> de m'inscrire:
 **Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 **Quand** je clique sur le bouton "S'inscrire".
@@ -33,7 +33,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 **Alors** je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription sur le service.
 
-### <u>En tant que</u> enseignant, <u>je veux</u> m'inscrire au site <u>afin</u> d'y accéder:
+### - <u>En tant que</u> enseignant, <u>je veux</u> m'inscrire au site <u>afin</u> d'y accéder:
 **Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
 **Quand** je remplis correctement ces champs, que je coche la case "Je suis un enseignant" puis que j'appuie sur le bouton de confirmation.
