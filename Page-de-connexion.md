@@ -19,7 +19,7 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 ## User stories
 
-### *En tant qu'*utilisateur*, *je veux* accéder au formulaire d'inscription *afin* de m'inscrire:
+### ***En tant qu***'*utilisateur, ***je veux*** accéder au formulaire d'inscription ***afin*** de m'inscrire:
 **Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 **Quand** je clique sur le bouton "S'inscrire".
