@@ -19,28 +19,28 @@ Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se conn
 
 ## User stories
 
-### En tant qu'utilisateur, je veux accéder au formulaire d'inscription afin de m'inscrire:
+### *En tant qu'*utilisateur*, *je veux* accéder au formulaire d'inscription *afin* de m'inscrire:
 **Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 **Quand** je clique sur le bouton "S'inscrire".
 
 **Alors** j'arrive sur un second formulaire avec plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
-### En tant qu'APPRENANT, je veux m'INSCRIRE au site afin d'y accéder:
+### *En tant qu'*apprenant, *je veux* m'inscrire au site *afin* d'y accéder:
 **Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
 **Quand** je remplis correctement ces champs puis que j'appuie sur le bouton de confirmation.
 
 **Alors** je vois sur mon écran que mon inscription a bien été prise en compte, et je reçois un mail me confirmant mon inscription sur le service.
 
-### En tant qu'ENSEIGNANT, je veux m'INSCRIRE au site afin d'y accéder:
+### En tant qu'enseignant, je veux m'inscrire au site afin d'y accéder:
 **Etant donné que** je suis sur le formulaire d'inscription qui contient plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", accepter les CGU..).
 
 **Quand** je remplis correctement ces champs, que je coche la case "Je suis un enseignant" puis que j'appuie sur le bouton de confirmation.
 
 **Alors** je vois sur mon écran que ma demande d'inscription a bien été prise en compte, et je recevrais un mail me confirmant mon inscription sur le service dès qu'un administrateur l'aura validé.
 
-### En tant que qu'utilisateur, je veux me CONNECTER au site afin d'y accéder:
+### En tant que qu'utilisateur, je veux me connecter au site afin d'y accéder:
 **Etant donné que** j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 **Quand** je remplis correctement les deux champs du formulaire ("identifiant" et "mot de passe")
